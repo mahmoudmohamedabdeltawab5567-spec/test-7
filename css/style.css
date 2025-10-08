@@ -1,0 +1,615 @@
+/****** start Global styles ******/
+body{
+    margin: 0;
+}
+*,
+*::after,
+*::before{
+    box-sizing: border-box;
+}
+
+.title h3{
+    font-size: 48px;
+    font-weight: 700;
+
+}
+.title p{
+    color: #4e4e4e;
+    position: relative;
+}
+.title p::after{
+    content: '';
+    background-color: #0078FF;
+    width: 50px;
+    height: 5px;
+    
+    position: absolute;
+    top: 130%;
+    left: 48%;
+   
+}
+a{
+    text-decoration: none;
+    
+    color: inherit;
+}
+ul{
+    list-style-type: none;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/****** end Global styles ******/
+
+
+/****** start navbar style ******/
+.my-nav .nav-link.active{
+   
+    position: relative;
+    font-weight: 600;
+}
+.my-nav .nav-link.active::after{
+    content: '';
+    width: 60%;
+    height: 2PX;
+    position: absolute;
+    bottom: 0;
+    left:8px;
+    display: block;
+    background-color:#fff;
+}
+.my-nav .nav-link{
+    position: relative;
+     font-weight: 600;
+     font-size: 18px;
+}
+.my-nav .child-nav{
+    font-size: 28px;
+    font-weight:600 ;
+}
+.my-nav .nav-link::after{
+    content: '';
+    width: 0%;
+    height: 2PX;
+    position: absolute;
+    bottom: 0;
+    left: 8px;
+    display: block;
+    background-color:  #fff;
+    transition: width 0.5s;
+}
+.my-nav .nav-link:hover::after{
+    width: 60%;
+}
+/****** end navbar style ******/
+
+/* ================================================= */
+
+/****** start home-section style ******/
+.home{
+    height: 100vh;
+    background-image:linear-gradient(rgb(0,0,0,0.5) ,rgb(0,0,0,0.5) ) , url(../images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;  
+     
+}
+.home .contant h1{
+
+    font-size: 72px;
+    font-weight: 600;
+    color: #fff;
+
+}
+.home .contant span{
+    color: #fff;
+    font-size: 40px;
+    font-weight: 600;
+}
+/* Designer Deveoloper */
+.home .contant span::after{
+    content: "";
+    animation: typing 5s  infinite;
+    border-right: 4px solid white;
+    padding-right: 10px;
+}
+@keyframes typing {
+    0%{
+        content: "D"
+    }
+    3%{
+        content: "De"
+    }
+    6%{
+        content: "Des"
+    }
+    9%{
+        content: "Desi"
+    }
+    12%{
+        content: "Desig"
+    }
+    15%{
+        content: "Design"
+    }
+    18%{
+        content: "Desige"
+    }
+    21%{
+        content: "Desiger"
+    }
+    24%{
+        content: "Desige"
+    }
+    27%{
+        content: "Desig"
+    }
+    30%{
+        content: "Desi"
+    }
+    33%{
+        content: "Des"
+    }
+    36%{
+        content: "De"
+    }
+    39%{
+        content: "D"
+    }
+
+
+     42%{
+        content: ""
+    }
+    45%{
+        content: "D"
+    }
+    48%{
+        content: "De"
+    }
+    51%{
+        content: "Dev"
+    }
+     54%{
+        content: "Deve"
+    }
+    57%{
+        content: "Devel"
+    }
+    60%{
+        content: "Develo"
+    }
+    63%{
+        content: "Develop"
+    }
+    66%{
+        content: "Develope"
+    }
+    69%{
+        content: "Developer"
+    }
+    72%{
+        content: ""
+    }
+    75%{
+        content: "Develope"
+    }
+    78%{
+        content: "Develop"
+    }
+    81%{
+        content: "Develo"
+    }
+    84%{
+        content: "Devel"
+    }
+    87%{
+        content: "Deve"
+    }
+    90%{
+        content: "Dev"
+    }
+    93%{
+        content: "De"
+    }
+    96%{
+        content: "D"
+    }
+    100%{
+        content: ""
+    }
+
+
+}
+
+/****** end home-section style ******/
+
+
+/****** start about-section style ******/
+
+.about {
+    background-color: #F5F5F5;
+}
+
+.about .item span{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.about .caption .test{
+     width: 100%;
+    height: 13px;
+    background-image: linear-gradient(90deg,#0078FF 0% 85%, #CDE1F8 85% 100%);
+    
+}
+.about .caption p:last-child{
+     width: 100%;
+    height: 13px;
+    background-image: linear-gradient(90deg,#0078FF 0% 90%, #CDE1F8 90% 100%);
+    
+}
+.about .caption .test-1{
+     width: 100%;
+    height: 13px;
+    background-image: linear-gradient(90deg,#0078FF 0% 75%, #CDE1F8 75% 100%);
+    
+}
+.about .caption .test-2{
+    width: 100%;
+    height: 13px;
+    background-image: linear-gradient(90deg,#0078FF 0% 50%, #CDE1F8 50% 100%);
+}
+.about .caption h6{
+    font-size: 18px;
+    font-weight: 600;
+    padding-bottom: 10px;
+}
+.about h5{
+    font-size: 32px;
+    font-weight: 500;
+    padding-bottom: 40px;
+    position: relative;
+   
+}
+.about h5::after{
+    content: '';
+    background-color: #0078FF;
+    width: 100px;
+    height: 3px;
+    position: absolute;
+    top: 60%;
+    left: 0;
+
+}
+
+/****** end about-section style ******/
+
+
+/* ================================================= */
+
+/****** start servises-section style ******/
+
+.services{
+    background-color: #F5F5F5;
+}
+.services .icons{
+    width: 120px;
+    height: 120px;
+    background-color:aliceblue;
+    margin: 0px auto;
+    border: 9px solid #0078FF;
+    border-radius: 50%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: border 1s;
+    transition: background-color 1s;
+}
+.services .inner h2{
+    font-size: 22px;
+    font-weight: 500;
+    padding: 10px 0;
+}
+.services .inner p{
+    color: #4e4e4e;
+  
+}
+
+.services .icons i{
+    font-size: 40px;
+    
+
+}
+.services .inner:hover .icons{
+    border: 10px solid #CDE1F8;
+    background-color:#0078FF ;
+}
+
+/****** end servises-section style ******/
+/****** =================================================  ,******/
+
+/****** start fourth-section style ******/
+.fourth-section{
+    background-image: linear-gradient(#0077ffbb  0% 100% ) , url(../images/post-3.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; 
+    min-height: 45vh; 
+    color: #fff;
+}
+
+.fourth-section .icons{
+    width: 80px;
+    height: 80px;
+    margin: auto;
+    border: 10px solid #CDE1F8;
+    font-size: 32px;
+    font-weight: 400;
+   
+}
+.fourth-section p{
+    font-size: 32px;
+    font-weight: 400;
+   
+}
+
+/****** end fourth-section style ******/
+
+/****** start portofolio styles *******/
+.portfolio{
+    background-color:#F5F5F5;
+
+}
+.portfolio .item-2{
+    width:40px;
+    height:40px;
+    border: 3px solid #0078FF;
+    border-radius: 50%;
+    position: relative;
+}
+.portfolio .item-2::after{
+    content: '';
+    width: 2px;
+    height: 20px;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%);
+    background-color: #0078FF;
+}
+.portfolio .item-2::before{
+    content: '';
+    width: 20px;
+    height: 2px;
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 25%;
+    transform: translateY(-50%);
+    background-color: #0078FF;
+}
+.portfolio .col-8 span{
+    font-size: 13px;
+    color: #4e4e4e;
+}
+.portfolio .col-8 .spa{
+    color: #0078ff;
+    font-size: 13px;
+}
+.portfolio .inner img{
+    transition: transform 1s;
+}
+.portfolio .inner:hover img{
+    transform: scale(1.3);
+}
+/****** end portofolio styles *******/
+
+
+/****** start fifth section styles *******/
+/****** end fifth styles *******/
+
+
+/****** start Blog styles *******/ 
+
+.blog{
+    background-color:#F5F5F5 ;
+}
+.blog .caption h3{
+    font-size: 21px;
+    font-weight: 500;
+    transition: color 1s;
+}
+.blog .caption h3:hover{
+    color: #0078ff;
+}
+.blog .caption p{
+    color: #4e4e4e;
+}
+.blog .my-item .item-4 span{
+  transition: color 1s;
+ 
+}
+.blog .my-item .item-4 span:hover{
+  color: #0078FF;
+}
+.blog .my-item .item-5 span i{
+    color: #4e4e4e;
+    
+}
+
+
+.blog .item-1 .box .test{
+    
+    background-color: #0078FF;
+    width: 70px;
+    height: 30px;
+   
+    color: #fff;
+
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    bottom: 0;
+    transform: translate(-50%);
+    border-radius: 4px;
+    
+}
+.blog .item-1 .box h6{
+    font-size: 11px;
+    font-weight: 500 ;
+}
+/* .blog .item::after{
+     content: 'WEB DESIGN';
+    width: 95px;
+    height: 32px;
+    display: block;
+    position: absolute;
+    top: 52%;
+    left: 39%;
+    font-size: 12px;
+    font-weight: 500 ;
+   
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    transform: translate(-50% -50%);
+    border-radius: 5px;
+    background-color: #0078FF;
+} */
+.blog .item .box .test{
+    
+    background-color: #0078FF;
+    width: 100px;
+    height: 30px;
+   
+    color: #fff;
+
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    transform: translate(-50%);
+    border-radius: 4px;
+    
+}
+.blog .item .test h6{
+    font-size: 11px;
+    font-weight: 500 ;
+}
+/******end Blog styles *******/ 
+
+/****** start seventh styles *******/ 
+
+.sventh .socrate .socrate-img-1 img {
+
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+
+
+} 
+.sventh .socrate .socrate-img-2 img {
+
+    width: 110px;
+    height: 160px;
+    border-radius: 50%;
+
+
+} 
+.sventh{
+    background-image: linear-gradient(#0077ffbb  0% 100% ) , url(../images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; 
+    min-height: 70vh; 
+    color: #fff;
+}
+
+.carousel-indicators [data-bs-target]{
+    width: 13px;
+    height: 13px;
+    background-color:lavenderblush;
+    border-radius: 50%;
+    text-indent: 0;
+
+}
+/****** end seventh styles *******/ 
+
+
+/****** start contant styles *******/ 
+.title h5{
+    font-size: 32px;
+    font-weight: 500;
+     position: relative;
+
+}
+
+.title h5::after{
+    content: '';
+    color: #000;
+    background-color: #0078FF;
+    width: 100px;
+    height: 3px;
+    position: absolute;
+    top: 130%;
+    left: 0%;
+   
+}
+
+.contant-2 {
+    background-image: linear-gradient(#0077ffbb  0% 100% ) , url(../images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed; 
+    min-height: 70vh; 
+    
+}
+
+.contant-2 .text  .my-ul li a{
+    width: 45px;
+    height: 45px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+   border: 3px solid#0077ffbb;
+   border-radius: 50%;
+   transition: border 1s ;
+   transition: background-color 1s ;
+   
+}
+.contant-2 .text  .my-ul a:hover{
+   border: 3px solid #cddcec;
+   background-color:#0078FF;
+
+}
+.contant-2 .text  .my-ul a i{
+    transition: color .5s;
+}
+.contant-2 .text  .my-ul a:hover i{
+    color: #fff;
+}
+
+/****** end contant styles *******/ 
+
+
+/****** end contant styles *******/ 
+.foater{
+    background-color: #0062D3;
+    color: #fff;
+}
+/****** end contant styles *******/ 
+
+
+
